@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目演进复盘"
+  short_description: "回溯历代需求，核实跨模块行为，筛选有证据的下一版反馈"
+  default_prompt: "请用 $ruan-evolution-review 复盘这个项目的历代需求与当前实现，检查跨模块承诺并整理值得处理的反馈。"
